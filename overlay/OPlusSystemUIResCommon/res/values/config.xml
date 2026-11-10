@@ -10,4 +10,16 @@
 
     <!-- Preferred max refresh rate at keyguard, if supported by the display. -->
     <integer name="config_keyguardMaxRefreshRate">60</integer>
+
+    <!-- Doze: brightness from qti.sensor.lux_aod, which reports 0 (dark) or 1 (bright).
+         Once the panel is in AOD the kernel ignores backlight and uses its own presets
+         (aod_light_mode_set: 51h = 0x1CA dark, 0x3DD bright). These values only apply
+         while the display is still ON during the lockscreen-to-AOD animation, so match
+         them to the presets to avoid a brightness jump. The AOD voltage/gamma settings make
+         the same DBV look slightly dimmer, so aim a little below the preset DBVs
+         (tuned by eye). Integer scale [1, 255]; DBV ~= 4110 * (value - 1) / 254 + 7. -->
+    <integer-array name="config_doze_brightness_sensor_to_brightness">
+        <item>27</item> <!-- 0: dark, DBV ~430 (preset 458) -->
+        <item>60</item> <!-- 1: bright, DBV ~962 (preset 989) -->
+    </integer-array>
 </resources>
