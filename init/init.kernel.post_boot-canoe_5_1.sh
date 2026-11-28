@@ -191,7 +191,7 @@ else
 		echo 614400 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
 		echo 864000 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
 	else
-		echo 787200 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+		echo 691200 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
 		echo 864000 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
 	fi
 fi
