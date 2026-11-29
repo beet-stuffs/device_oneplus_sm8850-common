@@ -14,6 +14,7 @@
       "Name": "CPUGoldClusterMinFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq",
       "Values": [
+        "9999999",
         "2227200",
         "1228800",
         "691200"
@@ -33,6 +34,7 @@
       "Name": "CPUPrimeClusterMinFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_min_freq",
       "Values": [
+        "9999999",
         "2112000",
         "883200"
       ],
@@ -94,6 +96,15 @@
       "ResetOnInit": true
     },
     {
+      "Name": "UclampBGMax",
+      "Path": "/dev/cpuctl/background/cpu.uclamp.max",
+      "Values": [
+        "50",
+        "25"
+      ],
+      "ResetOnInit": true
+    },
+    {
       "Name": "GPUMaxFreq",
       "Path": "/sys/class/kgsl/kgsl-3d0/max_clock_mhz",
       "Values": [
@@ -107,6 +118,7 @@
       "Path": "/sys/class/kgsl/kgsl-3d0/min_clock_mhz",
       "Values": [
         "646",
+        "342",
         "160"
       ],
       "ResetOnInit": true
@@ -490,6 +502,64 @@
       "Node": "DDRMemlatGoldMinFreq",
       "Duration": 1500,
       "Value": "1353000"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "UclampBGMax",
+      "Duration": 1500,
+      "Value": "50"
+    },
+    {
+      "PowerHint": "CPU_LOAD_RESET",
+      "Node": "GPUMinFreq",
+      "Duration": 50,
+      "Value": "342"
+    },
+    {
+      "PowerHint": "CPU_LOAD_RESET",
+      "Node": "CPUBWMinFreq",
+      "Duration": 33,
+      "Value": "1555000"
+    },
+    {
+      "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+      "Node": "GPUTouchWake",
+      "Duration": 50,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "DISPLAY_CHANGE",
+      "Type": "DoHint",
+      "Value": "LAUNCH"
+    },
+    {
+      "PowerHint": "DISPLAY_INACTIVE",
+      "Type": "EndHint",
+      "Value": "DISPLAY_UPDATE_IMMINENT"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "CPUGoldClusterMinFreq",
+      "Duration": 0,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "FIXED_PERFORMANCE",
+      "Node": "CPUPrimeClusterMinFreq",
+      "Duration": 0,
+      "Value": "9999999"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
