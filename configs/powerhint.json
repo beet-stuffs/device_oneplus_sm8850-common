@@ -16,7 +16,7 @@
       "Values": [
         "9999999",
         "2227200",
-        "1228800",
+        "998400",
         "691200"
       ],
       "ResetOnInit": true
@@ -375,7 +375,7 @@
       "PowerHint": "INTERACTION",
       "Node": "CPUGoldClusterMinFreq",
       "Duration": 0,
-      "Value": "1228800"
+      "Value": "998400"
     },
     {
       "PowerHint": "INTERACTION",
