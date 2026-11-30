@@ -22,4 +22,8 @@
         <item>27</item> <!-- 0: dark, DBV ~430 (preset 458) -->
         <item>60</item> <!-- 1: bright, DBV ~962 (preset 989) -->
     </integer-array>
+
+    <!-- Go black before AOD and fade AOD in, as stock does, so the panel's switch to its
+         low-power AOD mode happens while black instead of flickering on the AOD clock. -->
+    <bool name="config_blankEnteringDoze">true</bool>
 </resources>
