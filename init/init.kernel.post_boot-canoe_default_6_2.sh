@@ -180,7 +180,8 @@ if [ -d /proc/sys/walt ]; then
 else
 	echo "schedutil" > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
 	echo "schedutil" > /sys/devices/system/cpu/cpufreq/policy6/scaling_governor
-	echo 1 > /proc/sys/kernel/sched_pelt_multiplier
+	# The bootargs set the multiplier to 4 (8 ms half-life) for WALT kernels; use 16 ms.
+	echo 2 > /proc/sys/kernel/sched_pelt_multiplier
 fi
 
 if [ $platformid == "722" ] || [ $platformid == "723" ]; then # Alana settings
