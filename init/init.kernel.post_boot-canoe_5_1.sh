@@ -193,7 +193,7 @@ else
 		echo 864000 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
 		echo "0:614400 6:864000" > /data/vendor/perfd/default_scaling_min_freq
 	else
-		echo 787200 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
+		echo 691200 > /sys/devices/system/cpu/cpufreq/policy0/scaling_min_freq
 		echo 864000 > /sys/devices/system/cpu/cpufreq/policy5/scaling_min_freq
 		echo "0:787200 6:864000" > /data/vendor/perfd/default_scaling_min_freq
 	fi
