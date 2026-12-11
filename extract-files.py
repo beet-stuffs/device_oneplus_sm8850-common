@@ -41,8 +41,15 @@ def lib_fixup_system_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_system' if partition == 'system_ext' else None
 
 
+def lib_fixup_proto_absl_suffix(lib: str, *args, **kwargs):
+    return lib.rsplit('-', 2)[0]
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
+    (
+        'libprotobuf-cpp-lite-6.33.5-absl20260526',
+    ): lib_fixup_proto_absl_suffix,
     (
         'libaudiofoundation',
     ): lib_fixup_system_suffix,
@@ -89,6 +96,8 @@ blob_fixups: blob_fixups_user_type = {
         .apktool_patch('blob-patches/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.patch'),
     'vendor/etc/seccomp_policy/syshealthmon.policy': blob_fixup()
         .add_line_if_missing('clock_gettime: 1'),
+    'system_ext/bin/horae': blob_fixup()
+        .replace_needed('libprotobuf-cpp-lite-6.33.5.so', 'libprotobuf-cpp-lite-6.33.5-absl20260526.so'),
     'system_ext/lib64/libwfdavenhancements.so': blob_fixup()
         .binary_regex_replace(b'\xe8\\\x5e\x40\xf9', b'\xe8\x5a\x40\xf9'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
