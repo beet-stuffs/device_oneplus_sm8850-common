@@ -4,6 +4,7 @@
       "Name": "CPUGoldClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
       "Values": [
+        "1555200",
         "2227200",
         "2745600",
         "9999999"
@@ -16,6 +17,7 @@
       "Values": [
         "9999999",
         "2227200",
+        "1996800",
         "691200"
       ],
       "ResetOnInit": true
@@ -24,7 +26,9 @@
       "Name": "CPUPrimeClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq",
       "Values": [
+        "883200",
         "1747200",
+        "2227200",
         "9999999"
       ],
       "ResetOnInit": true
@@ -36,6 +40,24 @@
         "9999999",
         "2112000",
         "883200"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUGoldClusterDownStepPct",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/schedutil/down_step_pct",
+      "Values": [
+        "0",
+        "20"
+      ],
+      "ResetOnInit": true
+    },
+    {
+      "Name": "CPUPrimeClusterDownStepPct",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy6/schedutil/down_step_pct",
+      "Values": [
+        "0",
+        "20"
       ],
       "ResetOnInit": true
     },
@@ -117,6 +139,7 @@
       "Path": "/sys/class/kgsl/kgsl-3d0/min_clock_mhz",
       "Values": [
         "646",
+        "500",
         "342",
         "160"
       ],
@@ -248,6 +271,16 @@
         "EXPENSIVE_RENDERING",
         ""
       ],
+      "Type": "Property"
+    },
+    {
+      "Name": "ThermalEngineConfig",
+      "Path": "vendor.thermal-engine.config",
+      "Values": [
+        "/vendor/etc/thermal-engine-performance.conf",
+        "/vendor/etc/thermal-engine.conf"
+      ],
+      "ResetOnInit": true,
       "Type": "Property"
     },
     {
@@ -578,10 +611,82 @@
       "Value": "646"
     },
     {
-      "PowerHint": "Flipendo",
+      "PowerHint": "LOW_POWER",
       "Node": "CPUGoldClusterMaxFreq",
       "Duration": 0,
       "Value": "2227200"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2227200"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1555200"
+    },
+    {
+      "PowerHint": "Flipendo",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "883200"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUGoldClusterDownStepPct",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUPrimeClusterDownStepPct",
+      "Duration": 0,
+      "Value": "0"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUGoldClusterMinFreq",
+      "Duration": 0,
+      "Value": "1996800"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "GPUMinFreq",
+      "Duration": 0,
+      "Value": "500"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "CPUBWMinFreq",
+      "Duration": 0,
+      "Value": "1555000"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "LLCCBWMinFreq",
+      "Duration": 0,
+      "Value": "605600"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "UclampTAMin",
+      "Duration": 0,
+      "Value": "35"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "UclampTALatency",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "ThermalEngineConfig",
+      "Duration": 0,
+      "Value": "/vendor/etc/thermal-engine-performance.conf"
     },
     {
       "PowerHint": "DISPLAY_IDLE",
