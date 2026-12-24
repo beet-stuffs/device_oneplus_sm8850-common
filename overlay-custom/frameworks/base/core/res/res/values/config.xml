@@ -15,4 +15,8 @@
         <item>org.lineageos.settings.pluskey.KeyHandler</item>
         <item>com.android.touch.gestures.KeyHandler</item>
     </string-array>
+
+    <!-- Whether pocket mode also needs the light sensor to read dark. Off: its reading
+         can be old or late when the screen turns on. -->
+    <bool name="config_pocketUseLightSensor">false</bool>
 </resources>
