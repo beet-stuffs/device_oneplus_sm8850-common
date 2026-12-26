@@ -294,6 +294,7 @@ rproc_qcom_common.ko
 saupwk.ko
 sdca_registers_dlkm.ko
 simple_amp_dlkm.ko
+skin_cpu.ko
 slc_mpam.ko
 slc_perfmon.ko
 slim-qcom-ngd-ctrl.ko

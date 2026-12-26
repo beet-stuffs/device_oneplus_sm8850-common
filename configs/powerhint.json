@@ -274,14 +274,13 @@
       "Type": "Property"
     },
     {
-      "Name": "ThermalEngineConfig",
-      "Path": "vendor.thermal-engine.config",
+      "Name": "SkinCpuPerformance",
+      "Path": "/sys/module/skin_cpu/parameters/performance",
       "Values": [
-        "/vendor/etc/thermal-engine-performance.conf",
-        "/vendor/etc/thermal-engine.conf"
+        "1",
+        "0"
       ],
-      "ResetOnInit": true,
-      "Type": "Property"
+      "ResetOnInit": true
     },
     {
       "Name": "SYSTEM_UI_ADPF_PROFILES",
@@ -684,9 +683,9 @@
     },
     {
       "PowerHint": "PERFORMANCE",
-      "Node": "ThermalEngineConfig",
+      "Node": "SkinCpuPerformance",
       "Duration": 0,
-      "Value": "/vendor/etc/thermal-engine-performance.conf"
+      "Value": "1"
     },
     {
       "PowerHint": "DISPLAY_IDLE",

@@ -1,0 +1,2 @@
+# Power
+genfscon sysfs /module/skin_cpu/parameters/performance    u:object_r:sysfs_devices_system_cpu:s0
