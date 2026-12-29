@@ -6,7 +6,10 @@
       "Values": [
         "1555200",
         "2227200",
+        "2361600",
         "2745600",
+        "2899200",
+        "3187200",
         "9999999"
       ],
       "ResetOnInit": true
@@ -28,7 +31,12 @@
       "Values": [
         "883200",
         "1747200",
+        "1862400",
+        "2112000",
         "2227200",
+        "2438400",
+        "2880000",
+        "3129600",
         "9999999"
       ],
       "ResetOnInit": true
@@ -270,6 +278,15 @@
       "Path": "vendor.powerhal.rendering",
       "Values": [
         "EXPENSIVE_RENDERING",
+        ""
+      ],
+      "Type": "Property"
+    },
+    {
+      "Name": "PowerHALSkinMode",
+      "Path": "vendor.powerhal.skin",
+      "Values": [
+        "PERFORMANCE",
         ""
       ],
       "Type": "Property"
@@ -672,6 +689,132 @@
       "Node": "UclampTALatency",
       "Duration": 0,
       "Value": "1"
+    },
+    {
+      "PowerHint": "PERFORMANCE",
+      "Node": "PowerHALSkinMode",
+      "Duration": 0,
+      "Value": "PERFORMANCE"
+    },
+    {
+      "PowerHint": "SKIN_33",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2745600"
+    },
+    {
+      "PowerHint": "SKIN_33",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2438400"
+    },
+    {
+      "PowerHint": "SKIN_33_BURST",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3187200"
+    },
+    {
+      "PowerHint": "SKIN_33_BURST",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3129600"
+    },
+    {
+      "PowerHint": "SKIN_33_PERFORMANCE",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "SKIN_33_PERFORMANCE",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "9999999"
+    },
+    {
+      "PowerHint": "SKIN_35",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2361600"
+    },
+    {
+      "PowerHint": "SKIN_35",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2112000"
+    },
+    {
+      "PowerHint": "SKIN_35_BURST",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3187200"
+    },
+    {
+      "PowerHint": "SKIN_35_BURST",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3129600"
+    },
+    {
+      "PowerHint": "SKIN_35_PERFORMANCE",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2899200"
+    },
+    {
+      "PowerHint": "SKIN_35_PERFORMANCE",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2880000"
+    },
+    {
+      "PowerHint": "SKIN_35_PERFORMANCE_BURST",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3187200"
+    },
+    {
+      "PowerHint": "SKIN_35_PERFORMANCE_BURST",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "3129600"
+    },
+    {
+      "PowerHint": "SKIN_39",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2361600"
+    },
+    {
+      "PowerHint": "SKIN_39",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "1862400"
+    },
+    {
+      "PowerHint": "SKIN_39_BURST",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2745600"
+    },
+    {
+      "PowerHint": "SKIN_39_BURST",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2438400"
+    },
+    {
+      "PowerHint": "SKIN_39_PERFORMANCE",
+      "Node": "CPUGoldClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2745600"
+    },
+    {
+      "PowerHint": "SKIN_39_PERFORMANCE",
+      "Node": "CPUPrimeClusterMaxFreq",
+      "Duration": 0,
+      "Value": "2438400"
     },
     {
       "PowerHint": "DISPLAY_IDLE",
